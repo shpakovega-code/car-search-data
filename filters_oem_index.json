@@ -31,6 +31,7 @@
     "AMERICAN MOTORS AMC",
     "AMMANN",
     "BIG FILTER",
+    "BIG-FILTER",
     "BMW",
     "BOBCAT",
     "BOSCH",
@@ -98,6 +99,7 @@
     "MAHLE KNECHT",
     "MANITOU",
     "MANN FILTER",
+    "MANN-FILTER",
     "MASSEY-FERGUSON",
     "MAZDA",
     "MENZI MUCK",
@@ -223,7 +225,13 @@
     "1056004100",
     "1070521",
     "1083842",
+    "11 00 1 300 053",
+    "11 00 1 341 616",
+    "11 00 2 300 053",
     "11 42 0 306 483",
+    "11 42 1 460 697",
+    "11 42 1 460 833",
+    "11 42 1 460 845",
     "11 42 7 557 012",
     "11 42 7 622 446",
     "11 42 7 791 059",
@@ -285,6 +293,8 @@
     "1455760",
     "1483826",
     "1498018",
+    "15 20 096 45R",
+    "15 20 857 58R",
     "15 20 8ED 50A",
     "15200PH1004",
     "1520565F00",
@@ -307,6 +317,7 @@
     "1520831U01",
     "152083J400",
     "152083J400XX",
+    "152085758R",
     "1520865F00",
     "1520865F01",
     "1520865F0A",
@@ -585,6 +596,7 @@
     "4063396",
     "41 152 006 F",
     "41092",
+    "41152006F",
     "4135663",
     "42033-5400",
     "42033-5410",
@@ -696,10 +708,12 @@
     "6421840025",
     "6439354",
     "6439929",
+    "649000",
     "649007",
     "649012",
     "649013",
     "649014",
+    "649015",
     "649020",
     "650104",
     "650134",
@@ -1051,7 +1065,16 @@
     "FEYO143029A",
     "FHU800",
     "G6Y014302A",
+    "GB-1090",
+    "GB-1107",
     "GB-123",
+    "GB-1230",
+    "GB-1267",
+    "GB-1441",
+    "GB-1464EC",
+    "GB-1472EC",
+    "GB-1487EC",
+    "GB-155",
     "GB1072",
     "GB1219",
     "GB3228",
@@ -1091,6 +1114,8 @@
     "HE122-0338",
     "HE1923802",
     "HH153-32430",
+    "HU 711/6 z",
+    "HU6004x",
     "HU6014Z",
     "HU612/2X",
     "HU6122X",
@@ -1182,6 +1207,9 @@
     "N23123802",
     "N35014302",
     "N3Y614302",
+    "OC 217",
+    "OC 264",
+    "OC 456",
     "OC1051",
     "OC1063",
     "OC1196",
@@ -1197,13 +1225,19 @@
     "OC534",
     "OC5933",
     "OC977/1",
+    "OE 672/4",
+    "OE 672/7A",
     "OE648/6",
     "OE673",
+    "OE674/6",
     "OE6771",
     "OE685/1",
-    "OE6855",
     "OE688",
+    "OE695",
     "OJE15-14302",
+    "OP 526/1",
+    "OP 526/7",
+    "OP 621",
     "OP520/1",
     "OP5201",
     "OP530",
@@ -1230,6 +1264,7 @@
     "OP643",
     "OP643/2",
     "OP643/3",
+    "OX 404D",
     "OX339/2D",
     "OX3392D",
     "OX377D",
@@ -1238,6 +1273,7 @@
     "OX401D",
     "OX414D1",
     "OX8132D",
+    "OX982D",
     "P575",
     "P6163",
     "PEY014302",
@@ -1293,6 +1329,9 @@
     "VOF93",
     "VW03L115562",
     "VW06A115561B",
+    "W 610/9",
+    "W 719/30",
+    "W 719/45",
     "W6019",
     "W610/3",
     "W610/6",
@@ -1620,6 +1659,14 @@
     },
     {
       "filter_code": "AG-018",
+      "brand": "BIG FILTER",
+      "oem_numbers": [
+        "GB-1090"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-018",
       "brand": "COMPAIR",
       "oem_numbers": [
         "75876"
@@ -1631,6 +1678,14 @@
       "brand": "DULEVO",
       "oem_numbers": [
         "D73X500000"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-018",
+      "brand": "FILTRON",
+      "oem_numbers": [
+        "OP 526/1"
       ],
       "count": 1
     },
@@ -1659,6 +1714,32 @@
         "VW06A115561B"
       ],
       "count": 2
+    },
+    {
+      "filter_code": "AG-018",
+      "brand": "MAHLE KNECHT",
+      "oem_numbers": [
+        "OC 264"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-018",
+      "brand": "MANN-FILTER",
+      "oem_numbers": [
+        "W 719/30"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-018",
+      "brand": "OPEL",
+      "oem_numbers": [
+        "41152006F",
+        "649000",
+        "649015"
+      ],
+      "count": 3
     },
     {
       "filter_code": "AG-018",
@@ -1691,6 +1772,22 @@
     },
     {
       "filter_code": "AG-019",
+      "brand": "BIG FILTER",
+      "oem_numbers": [
+        "GB-1107"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-019",
+      "brand": "FILTRON",
+      "oem_numbers": [
+        "OP 526/7"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-019",
       "brand": "GEELY",
       "oem_numbers": [
         "1016053926",
@@ -1703,6 +1800,22 @@
       "brand": "GREAT WALL",
       "oem_numbers": [
         "1017100XEC01"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-019",
+      "brand": "MAHLE KNECHT",
+      "oem_numbers": [
+        "OC 456"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-019",
+      "brand": "MANN-FILTER",
+      "oem_numbers": [
+        "W 719/45"
       ],
       "count": 1
     },
@@ -2059,6 +2172,14 @@
     },
     {
       "filter_code": "AG-022",
+      "brand": "BIG FILTER",
+      "oem_numbers": [
+        "GB-155"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-022",
       "brand": "CASE-INTERNATIONAL",
       "oem_numbers": [
         "311159A1"
@@ -2099,6 +2220,14 @@
         "71768154"
       ],
       "count": 4
+    },
+    {
+      "filter_code": "AG-022",
+      "brand": "FILTRON",
+      "oem_numbers": [
+        "OP 621"
+      ],
+      "count": 1
     },
     {
       "filter_code": "AG-022",
@@ -2154,9 +2283,25 @@
     },
     {
       "filter_code": "AG-022",
+      "brand": "MAHLE KNECHT",
+      "oem_numbers": [
+        "OC 217"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-022",
       "brand": "MANITOU",
       "oem_numbers": [
         "90915-10004"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-022",
+      "brand": "MANN-FILTER",
+      "oem_numbers": [
+        "W 610/9"
       ],
       "count": 1
     },
@@ -2574,6 +2719,14 @@
     },
     {
       "filter_code": "AG-023",
+      "brand": "LADA",
+      "oem_numbers": [
+        "152085758R"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-023",
       "brand": "LAMBORGHINI",
       "oem_numbers": [
         "0.0094.794.1",
@@ -2745,6 +2898,15 @@
       "oem_numbers": [
         "PW 510577",
         "PW 510577 E"
+      ],
+      "count": 2
+    },
+    {
+      "filter_code": "AG-023",
+      "brand": "RENAULT",
+      "oem_numbers": [
+        "15 20 096 45R",
+        "15 20 857 58R"
       ],
       "count": 2
     },
@@ -3377,6 +3539,19 @@
         "AG-029"
       ],
       "count": 1
+    },
+    {
+      "filter_code": "AG-029",
+      "brand": "BMW",
+      "oem_numbers": [
+        "11 00 1 300 053",
+        "11 00 1 341 616",
+        "11 00 2 300 053",
+        "11 42 1 460 697",
+        "11 42 1 460 833",
+        "11 42 1 460 845"
+      ],
+      "count": 6
     },
     {
       "filter_code": "AG-029",
@@ -4558,12 +4733,19 @@
     },
     {
       "filter_code": "AG-080",
+      "brand": "BIG FILTER",
+      "oem_numbers": [
+        "GB-1230"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-080",
       "brand": "FILTRON",
       "oem_numbers": [
-        "OE685/1",
-        "OE6855"
+        "OE685/1"
       ],
-      "count": 2
+      "count": 1
     },
     {
       "filter_code": "AG-080",
@@ -4620,9 +4802,9 @@
     },
     {
       "filter_code": "AG-081",
-      "brand": "BIG FILTER",
+      "brand": "BIG-FILTER",
       "oem_numbers": [
-        "GB3228"
+        "OE688"
       ],
       "count": 1
     },
@@ -4630,7 +4812,7 @@
       "filter_code": "AG-081",
       "brand": "FILTRON",
       "oem_numbers": [
-        "OE688"
+        "GB3228"
       ],
       "count": 1
     },
@@ -4665,7 +4847,7 @@
     },
     {
       "filter_code": "AG-081",
-      "brand": "MANN FILTER",
+      "brand": "MANN-FILTER",
       "oem_numbers": [
         "HU7008Z"
       ],
@@ -4685,6 +4867,38 @@
         "J9091520003"
       ],
       "count": 8
+    },
+    {
+      "filter_code": "AG-082",
+      "brand": "BIG-FILTER",
+      "oem_numbers": [
+        "GB-1464EC"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-082",
+      "brand": "FILTRON",
+      "oem_numbers": [
+        "OE695"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-082",
+      "brand": "MAHLE KNECHT",
+      "oem_numbers": [
+        "OX982D"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-082",
+      "brand": "MANN-FILTER",
+      "oem_numbers": [
+        "HU 711/6 z"
+      ],
+      "count": 1
     },
     {
       "filter_code": "AG-082",
@@ -4714,6 +4928,14 @@
       "brand": "-",
       "oem_numbers": [
         "AG-083"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-083",
+      "brand": "BIG-FILTER",
+      "oem_numbers": [
+        "GB-1441"
       ],
       "count": 1
     },
@@ -4761,7 +4983,7 @@
     },
     {
       "filter_code": "AG-083",
-      "brand": "MANN FILTER",
+      "brand": "MANN-FILTER",
       "oem_numbers": [
         "HU821X"
       ],
@@ -4804,9 +5026,25 @@
     },
     {
       "filter_code": "AG-085",
+      "brand": "BIG FILTER",
+      "oem_numbers": [
+        "GB-1487EC"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-085",
       "brand": "BMW",
       "oem_numbers": [
         "11428575211"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-085",
+      "brand": "FILTRON",
+      "oem_numbers": [
+        "OE 672/7A"
       ],
       "count": 1
     },
@@ -4820,9 +5058,17 @@
     },
     {
       "filter_code": "AG-085",
-      "brand": "MANN FILTER",
+      "brand": "MANN-FILTER",
       "oem_numbers": [
         "HU6014Z"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-086",
+      "brand": "BIG-FILTER",
+      "oem_numbers": [
+        "GB-1472EC"
       ],
       "count": 1
     },
@@ -4831,6 +5077,30 @@
       "brand": "BMW",
       "oem_numbers": [
         "11 42 8 507 683"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-086",
+      "brand": "FILTRON",
+      "oem_numbers": [
+        "OE 672/4"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-086",
+      "brand": "MAHLE KNECHT",
+      "oem_numbers": [
+        "OX 404D"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-086",
+      "brand": "MANN-FILTER",
+      "oem_numbers": [
+        "HU6004x"
       ],
       "count": 1
     },
@@ -4852,9 +5122,25 @@
     },
     {
       "filter_code": "AG-088",
+      "brand": "BIG-FILTER",
+      "oem_numbers": [
+        "GB-1267"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-088",
       "brand": "DYNAPAC",
       "oem_numbers": [
         "4700134161"
+      ],
+      "count": 1
+    },
+    {
+      "filter_code": "AG-088",
+      "brand": "FILTRON",
+      "oem_numbers": [
+        "OE674/6"
       ],
       "count": 1
     },
@@ -4888,7 +5174,7 @@
     },
     {
       "filter_code": "AG-088",
-      "brand": "MANN FILTER",
+      "brand": "MANN-FILTER",
       "oem_numbers": [
         "HU7027Z"
       ],
